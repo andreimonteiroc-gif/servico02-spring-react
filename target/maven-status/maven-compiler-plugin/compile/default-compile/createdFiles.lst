@@ -1,0 +1,13 @@
+com\api\servico02\security\CustomUserDetailsService.class
+com\api\servico02\security\JwtTokenUtil.class
+com\api\servico02\services\ProductService.class
+com\api\servico02\config\OpenApiConfig.class
+com\api\servico02\controllers\AuthController$LoginResponse.class
+com\api\servico02\controllers\AuthController.class
+com\api\servico02\repositories\ProductRepository.class
+com\api\servico02\security\JwtAuthenticationFilter.class
+com\api\servico02\Servico02Application.class
+com\api\servico02\config\SecurityConfig.class
+com\api\servico02\controllers\ProductController.class
+com\api\servico02\controllers\AuthController$LoginRequest.class
+com\api\servico02\models\Product.class

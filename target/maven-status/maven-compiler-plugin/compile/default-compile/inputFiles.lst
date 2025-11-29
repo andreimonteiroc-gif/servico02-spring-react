@@ -1,0 +1,11 @@
+C:\Users\Andrei Monteiro\OneDrive\Documentos\VSCODE\Servico02\src\main\java\com\api\servico02\config\OpenApiConfig.java
+C:\Users\Andrei Monteiro\OneDrive\Documentos\VSCODE\Servico02\src\main\java\com\api\servico02\config\SecurityConfig.java
+C:\Users\Andrei Monteiro\OneDrive\Documentos\VSCODE\Servico02\src\main\java\com\api\servico02\controllers\AuthController.java
+C:\Users\Andrei Monteiro\OneDrive\Documentos\VSCODE\Servico02\src\main\java\com\api\servico02\controllers\ProductController.java
+C:\Users\Andrei Monteiro\OneDrive\Documentos\VSCODE\Servico02\src\main\java\com\api\servico02\models\Product.java
+C:\Users\Andrei Monteiro\OneDrive\Documentos\VSCODE\Servico02\src\main\java\com\api\servico02\repositories\ProductRepository.java
+C:\Users\Andrei Monteiro\OneDrive\Documentos\VSCODE\Servico02\src\main\java\com\api\servico02\security\CustomUserDetailsService.java
+C:\Users\Andrei Monteiro\OneDrive\Documentos\VSCODE\Servico02\src\main\java\com\api\servico02\security\JwtAuthenticationFilter.java
+C:\Users\Andrei Monteiro\OneDrive\Documentos\VSCODE\Servico02\src\main\java\com\api\servico02\security\JwtTokenUtil.java
+C:\Users\Andrei Monteiro\OneDrive\Documentos\VSCODE\Servico02\src\main\java\com\api\servico02\services\ProductService.java
+C:\Users\Andrei Monteiro\OneDrive\Documentos\VSCODE\Servico02\src\main\java\com\api\servico02\Servico02Application.java
